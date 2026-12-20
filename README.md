@@ -17,7 +17,7 @@
 <details>
   <summary>👨‍💻 More about me</summary>
 
-  - 💬 I am 21 years old and based in Brazil, with a C1 level of English. I am naturally curious, adaptable, and always looking for opportunities to learn something new. I value clear communication, teamwork, leadership, and continuous improvement. My professional experiences outside of software development have taught me how to lead teams, collaborate effectively, work with the public, handle administrative processes, and adapt to different systems and environments.
+  - 💬 I am 22 years old and based in Brazil, with a C1 level of English. I am naturally curious, adaptable, and always looking for opportunities to learn something new. I value clear communication, teamwork, leadership, and continuous improvement. My professional experiences outside of software development have taught me how to lead teams, collaborate effectively, work with the public, handle administrative processes, and adapt to different systems and environments.
 
   - ⚡ I enjoy books, manga, anime, and games. Music is also a big part of my life: I sing and play guitar, and it is one of the ways I express myself and think. Some of my best ideas and moments of clarity have come while singing and playing.
 </details>
