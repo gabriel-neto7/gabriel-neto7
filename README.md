@@ -30,9 +30,9 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielneto7)
 
 <!-- GithubStats -->
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=gabriel-neto7&layout=compact&langs_count=6&theme=tokyonight)](https://github-stats-extended.vercel.app/api/top-langs?username=gabriel-neto7&layout=compact&langs_count=6&theme=tokyonight)
+[![GitHub Stats](profile/top-langs.svg)](profile/top-langs.svg)
 <br>
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=gabriel-neto7&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=tokyonight)](https://github-stats-extended.vercel.app/api?username=gabriel-neto7&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=tokyonight)
+[![GitHub Stats](profile/stats.svg)](profile/stats.svg)
 
 <!-- Portfolio -->
 ## Portfolio:
