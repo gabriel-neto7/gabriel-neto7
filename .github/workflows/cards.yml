@@ -2,7 +2,7 @@ name: Update README cards
 
 on:
   schedule:
-    - cron: "17 * * * *" # Every hour. Minute 17 avoids the busy start of the hour.
+    - cron: "1 * * * *" # First minute of every hour. GitHub may start it late: see the issue about delayed cards.
   workflow_dispatch:
 
 jobs:
