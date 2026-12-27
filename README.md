@@ -36,9 +36,9 @@
 
 <!-- Portfolio -->
 ## Portfolio:
-- [Portfolio](https://portfolio.gabrielneto-prod.workers.dev/en/): my website, in English and Portuguese. Built with Claude Code and led by me. [Code](https://github.com/gabriel-neto7/portfolio)
-- [Sudeste Montagens](https://sudeste-site.gabrielneto-prod.workers.dev/): test version of a website for a steel structure company in Brazil. Built with Claude Code and led by me.
-- [Cadence](https://portfolio.gabrielneto-prod.workers.dev/en/cadence/): habit app for Android, made for my own use. Built with Claude Code and led by me.
+- [Portfolio](https://portfolio.gabrielneto-prod.workers.dev/en/): my website, in English and Portuguese. [Code](https://github.com/gabriel-neto7/portfolio)
+- [Sudeste Montagens](https://sudeste-site.gabrielneto-prod.workers.dev/): test version of a website for a steel structure company in Brazil.
+- [Cadence](https://portfolio.gabrielneto-prod.workers.dev/en/cadence/): habit app for Android, made for my own use.
 
 <!-- GIF -->
 <p align="left">
