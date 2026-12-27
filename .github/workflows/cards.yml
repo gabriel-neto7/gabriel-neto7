@@ -19,7 +19,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&rank_icon=percentile&include_all_commits=true&theme=tokyonight
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&include_all_commits=true&theme=tokyonight
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
